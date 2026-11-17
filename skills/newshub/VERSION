@@ -1,0 +1,15 @@
+newshub-skill 0.4.0
+revision b574f38
+
+# sha256 of each file as committed, before the site url is filled in. To check one:
+#   curl -fsSL https://wqu.guru/skill/SKILL.md | sed 's|https://wqu.guru|__BASE_URL__|g' | shasum -a 256
+7530b76112fd7357cfd274514d054aaa7c9aa87f60d1ad074134031b30f09d62  SKILL.md
+3429589e02d30510737075d7a982effa11be25af5f82823dd5d76772b6d2992d  install.sh
+3b71f6562aaffc57ea3939aa05df10109f29d72c8dbee4e1396125521535eeaa  README.md
+7a021e3b4aa0a157a8ec44e613e048bcaeba5f43aef2edf7e850dd3dabab9974  references/curl-recipes.md
+640b9387aa4a23de04862d256e5fd03166b1d40a14b421797402f7a85a2f1e4f  references/response-shapes.md
+eca3fb58cce8b3f4b67dd7d919dec1d423058f51e98319d07bdd458cdd4eaf15  references/output-templates.md
+23b851d2e6b13287d966b52ed851a08c2d45d5e480fbd9ecd25644ba545d9d50  references/playbooks.md
+0e8768d75441ff484ee7cf7d2071232e15fdf617a5d0aa2497d83e6ee5ed6489  references/data-map.md
+08942df0d8dff9b4d1b7fd950d6e0e3bdd978f449eb8e7c0d0086ce4dcddca07  scripts/nh.py
+b6131205a854dcfea3b3e7f42466173e74f74257f7ecd3c03f79de432cdd9103  scripts/growth.py
