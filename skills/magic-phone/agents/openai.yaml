@@ -1,0 +1,4 @@
+interface:
+  display_name: "Magic 手机"
+  short_description: "从 Mac 经 Tailscale 操作 Magic 手机，诊断远控并读取相册"
+  default_prompt: "请用 $magic-phone 检查 Magic 手机连接并按我的要求操作。"

@@ -7,6 +7,13 @@
 | `bestpaper-writing` | [Best-Paper-Writing-Skill](https://github.com/gulucaptain/Best-Paper-Writing-Skill) | `b9eff99a2130bea960ef1050eacf9f40cb792dd4` |
 | `security-audit` | [Cloudflare security-audit-skill](https://github.com/cloudflare/security-audit-skill) | `c1c8a8c1471069fb0e188eeaff69b8e8db6564a8` |
 | `newshub` | [NewsHub Agent 接入](https://wqu.guru/agent) | `0.4.0`，revision `b574f38` |
+| `magic-phone` | [tailscale-phone-bridge](https://github.com/donk666-git/tailscale-phone-bridge) | 自用 Magic 入口，兼容本地 CLI 基线 `229605b` |
+
+## Magic 手机和 Mac
+
+`skills/magic-phone/` 只保存个人操作约定。CLI、安卓助手和面向其他用户的通用技能在独立仓库开发。不要将设备配置、密码、同步码、签名文件或手机媒体加入此仓库。
+
+在 Mac 安装并配置自己的 `jamy` 入口后，在仓库根目录执行 `bash scripts/link-magic-mac.sh`。脚本仅创建缺失的技能链接，发现同名冲突会退出。Codex、Claude Code、DeepSeek Harness 默认共享这份技能，若本机已有 Antigravity CLI 技能目录也会链接。客户端能否操作屏幕还取决于本地命令和图片查看能力。用 `jamy doctor` 检查连通性。Windows 上的目录联接只分发说明，当前没有验证原生 Windows 控制端。
 
 ## Windows 本机加载
 
