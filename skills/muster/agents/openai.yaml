@@ -1,0 +1,4 @@
+interface:
+  display_name: "Muster"
+  short_description: "使用本机 Muster 管理团队、角色及任务，核对连接与交接状态"
+  default_prompt: "请用 $muster 检查当前实例并列出可用的团队和角色。"
